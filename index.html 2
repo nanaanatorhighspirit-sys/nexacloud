@@ -1,0 +1,66 @@
+# nexacloud
+NexaCloud — Website Creation, Hosting and Maintenance
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexaCloud | Digital Services</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#07111f;color:#fff;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:25px 8%;background:#10243a}
+.logo{font-size:25px;font-weight:bold;color:#55e4dc}
+.hero{padding:90px 8%;max-width:900px}
+h1{font-size:48px;line-height:1.2}
+h1 span,h2{color:#55e4dc}
+p{color:#b5c5d8}
+.btn{display:inline-block;background:#55e4dc;color:#07111f;padding:12px 22px;text-decoration:none;border-radius:8px;font-weight:bold}
+section{padding:45px 8%}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#10243a;padding:24px;border-radius:12px}
+footer{padding:25px 8%;border-top:1px solid #263950;color:#b5c5d8}
+</style>
+</head>
+<body>
+<header><div class="logo">NEXACLOUD</div></header>
+
+<div class="hero">
+<p>YOUR DIGITAL JOURNEY STARTS HERE</p>
+<h1>Build your presence.<br><span>Grow with confidence.</span></h1>
+<p>We help individuals and businesses build their online presence through website creation, hosting and maintenance.</p>
+<a class="btn" href="#services">Explore Our Services</a>
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="cards">
+<div class="card">
+<h3>Website Creation</h3>
+<p>Professional and responsive websites for businesses and individuals.</p>
+</div>
+<div class="card">
+<h3>Web Hosting</h3>
+<p>Support to get your website published and accessible online.</p>
+</div>
+<div class="card">
+<h3>Website Maintenance</h3>
+<p>Updates and ongoing care to keep your website running smoothly.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>About NexaCloud</h2>
+<p>Our mission is to make digital services simpler, more accessible and easier to understand.</p>
+</section>
+
+<section>
+<h2>Let's Build Something</h2>
+<p>Our customer enquiry channels will be announced when ready.</p>
+</section>
+
+<footer>© 2026 NexaCloud | Website Creation · Hosting · Maintenance</footer>
+</body>
+</html>
